@@ -4,6 +4,8 @@ I keep production systems running: data integrations, automation, and reliable s
 
 Most recently at American Homes 4 Rent (2022–2026), where I managed the Power BI and Microsoft Fabric environment, built the organization's first deployment pipeline, and created FinOps reporting on Azure spend. That work was site reliability in function — keeping production systems running, deployable, and affordable — even when the title said something else.
 
+Currently pursuing a full-time senior site reliability / platform engineering role.
+
 What I do
 - Site reliability: production support, deployment pipelines (Development, Test, Production), incident resolution, runbooks and documentation
 - Data integrations & automation: Azure PaaS and SaaS, Azure Automation runbooks, PowerShell, Python, SSIS
@@ -14,7 +16,7 @@ Projects
 - Roku Voice Assistant — a voice-control platform: Python Flask REST API, AWS Lambda + Alexa Skills Kit serverless integration, C#/.NET worker service, iOS-optimized mobile PWA
 
 Writing
-- The Independent Entrepreneur in 2026 — a daily article series on systems, data engineering, and independent work: https://theworldin.wordpress.com/
+- The Independent Entrepreneur in 2026 — a daily article series on systems, data engineering, and independent work, published as a marketing tool while I pursue a full-time role: https://theworldin.wordpress.com/
 
 Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
