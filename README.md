@@ -1,25 +1,24 @@
-Hi, I’m Timothy — Cloud Database Analyst & Automation‑Driven DBA
-I specialize in SQL Server and PostgreSQL administration across enterprise, hybrid, and cloud environments. My work focuses on performance tuning, HA/DR, secure configuration, and automation using Python and PowerShell. I’ve supported regulated industries with requirements aligned to NIST, FedRAMP, HIPAA, and PCI.
+Hi, I'm Timothy — Site Reliability Engineer
 
-What I Do
-Optimize SQL Server & PostgreSQL performance
+I keep production systems running: data integrations, automation, and reliable systems. 15+ years across production support, application engineering, and systems engineering.
 
-Build Python automation for maintenance, monitoring, and DR validation
+Most recently at American Homes 4 Rent (2022–2026), where I managed the Power BI and Microsoft Fabric environment, built the organization's first deployment pipeline, and created FinOps reporting on Azure spend. That work was site reliability in function — keeping production systems running, deployable, and affordable — even when the title said something else.
 
-Strengthen HA/DR readiness through restore testing and replication analysis
+What I do
+- Site reliability: production support, deployment pipelines (Development, Test, Production), incident resolution, runbooks and documentation
+- Data integrations & automation: Azure PaaS and SaaS, Azure Automation runbooks, PowerShell, Python, SSIS
+- Analytics: Power BI and Microsoft Fabric administration, FinOps / Azure Cost Management
+- Systems management: ERP administration, IT infrastructure, identity and access management
 
-Modernize legacy systems for Azure SQL and GCP Cloud SQL
+Projects
+- Roku Voice Assistant — a voice-control platform: Python Flask REST API, AWS Lambda + Alexa Skills Kit serverless integration, C#/.NET worker service, iOS-optimized mobile PWA
 
-Support secure database operations with IAM, RBAC, encryption, and auditing
+Writing
+- The Independent Entrepreneur in 2026 — a daily article series on systems, data engineering, and independent work: https://theworldin.wordpress.com/
 
-Improve reliability for BI, ETL, and mission‑critical applications
+Volunteer
+- Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
-Technologies
-SQL Server • PostgreSQL • Azure SQL • GCP Cloud SQL
-Python • PowerShell • SSIS • Power BI • SSRS
-Azure Monitor • Cloud SQL Insights • Git • Jira • Confluence
-
-What I’m Working On
-Cloud‑aligned DBA automation, performance tuning frameworks, and DR validation tooling.
-
-If you’re interested in cloud database reliability, automation, or performance engineering, feel free to connect.
+Work with me
+- Hire Me: https://theworldin.wordpress.com/hire-me/
+- LinkedIn: https://www.linkedin.com/in/timothy-webb-b7797b12/
