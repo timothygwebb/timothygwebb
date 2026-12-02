@@ -21,6 +21,10 @@ Writing
 Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
+Early career
+- FreeLife International — Independent Marketing Executive (part-time), 2005–2007: ran an independent health-and-wellness distributorship alongside part-time teaching at McDowell Technical Community College; operated tgwebb.freelife.com
+- Excite Virtual Places — Community Moderator, late 1990s–early 2000s: moderated live avatar chat rooms for a graphical chat platform; worked closely with platform owners
+
 Work with me
 - Hire Me: https://theworldin.wordpress.com/hire-me/
 - LinkedIn: https://www.linkedin.com/in/timothy-webb-b7797b12/
