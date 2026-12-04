@@ -22,6 +22,7 @@ Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
 Early career
+- Marion Christian Academy — Director of Technology & Computer Technology Teacher (part-time), 2003–2011: built the school's computer lab and network-access program from the ground up, developed the curriculum and taught grades K–12, implemented the Linux-based (CentOS) School Dynamics grading software, wrote grants, founded the school's first Tri-M Music Honor Society chapter, and migrated the network to Nebo Christian Academy after the school closed in 2011
 - FreeLife International — Independent Marketing Executive (part-time), 2005–2007: ran an independent health-and-wellness distributorship alongside part-time teaching at McDowell Technical Community College; operated tgwebb.freelife.com
 - Excite Virtual Places — Community Moderator, late 1990s–early 2000s: moderated live avatar chat rooms for a graphical chat platform; worked closely with platform owners
 
