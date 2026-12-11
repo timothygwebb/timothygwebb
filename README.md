@@ -18,6 +18,10 @@ Projects
 Writing
 - The Independent Entrepreneur in 2026 — a daily article series on systems, data engineering, and independent work, published as a marketing tool while I pursue a full-time role: https://theworldin.wordpress.com/
 
+Education
+- Bachelor of Science in Management – Information Technology Management, Purdue University Global (formerly Kaplan University), 2005 — inducted into three honor societies: Alpha Beta Kappa, Epsilon Delta Pi (Alpha Tau Chapter), and Sigma Beta Delta; member, Collegiate Entrepreneurs' Organization
+- Associate's degree in Information Technology, McDowell Technical Community College, 2001
+
 Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
