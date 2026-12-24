@@ -19,14 +19,14 @@ Writing
 - The Independent Entrepreneur in 2026 — a daily article series on systems, data engineering, and independent work, published as a marketing tool while I pursue a full-time role: https://theworldin.wordpress.com/
 
 Education
-- Bachelor of Science in Management – Information Technology Management, Purdue University Global (formerly Kaplan University), 2005 — inducted into three honor societies: Alpha Beta Kappa, Epsilon Delta Pi (Alpha Tau Chapter), and Sigma Beta Delta; member, Collegiate Entrepreneurs' Organization
+- Bachelor of Science in Management – Information Technology Management, Kaplan University, 2005 — inducted into three honor societies: Alpha Beta Kappa, Epsilon Delta Pi (Alpha Tau Chapter), and Sigma Beta Delta; member, Collegiate Entrepreneurs' Organization
 - Associate's degree in Information Technology, McDowell Technical Community College, 2001
 
 Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
 Early career
-- Marion Christian Academy — Director of Technology & Computer Technology Teacher (part-time), 2003–2011: built the school's computer lab and network-access program from the ground up, developed the curriculum and taught grades K–12, implemented the Linux-based (CentOS) School Dynamics grading software, wrote grants, founded the school's first Tri-M Music Honor Society chapter, and migrated the network to Nebo Christian Academy after the school closed in 2011
+- Marion Christian Academy — Director of Technology & Computer Technology Teacher (part-time), 2003–2011: built the school's computer lab and network-access program from the ground up, developed the curriculum and taught grades 7–12, implemented the Linux-based (CentOS) School Dynamics grading software, wrote grants, founded the school's first Tri-M Music Honor Society chapter, and migrated the network to Nebo Christian Academy after the school closed in 2011
 - FreeLife International — Independent Marketing Executive (part-time), 2005–2007: ran an independent health-and-wellness distributorship alongside part-time teaching at McDowell Technical Community College; operated tgwebb.freelife.com
 - Excite Virtual Places — Community Moderator, late 1990s–early 2000s: moderated live avatar chat rooms for a graphical chat platform; worked closely with platform owners
 
