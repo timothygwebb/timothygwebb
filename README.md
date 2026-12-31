@@ -4,7 +4,7 @@ I keep production systems running: data integrations, automation, and reliable s
 
 Most recently at American Homes 4 Rent (2022–2026), where I managed the Power BI and Microsoft Fabric environment, built the organization's first deployment pipeline, and created FinOps reporting on Azure spend. That work was site reliability in function — keeping production systems running, deployable, and affordable — even when the title said something else.
 
-Currently pursuing a full-time senior site reliability / platform engineering role.
+Currently pursuing a full-time senior site reliability / platform engineering role. I am seeking employment that is remote, hybrid, or onsite within an hour drive of Inman S.C.
 
 What I do
 - Site reliability: production support, deployment pipelines (Development, Test, Production), incident resolution, runbooks and documentation
@@ -20,14 +20,16 @@ Writing
 
 Education
 - Bachelor of Science in Management – Information Technology Management, Kaplan University, 2005 — inducted into three honor societies: Alpha Beta Kappa, Epsilon Delta Pi (Alpha Tau Chapter), and Sigma Beta Delta; member, Collegiate Entrepreneurs' Organization
-- Associate's degree in Information Technology, McDowell Technical Community College, 2001
+- Associate's degree, McDowell Technical Community College, 2001
 
 Volunteer
 - Co-organizer, Spartanburg SC WordPress Meetup (since 2018)
 
-Early career
+Career history
+- Brevard College — Administrative Software Analyst, February 2015–April 2017
 - Marion Christian Academy — Director of Technology & Computer Technology Teacher (part-time), 2003–2011: built the school's computer lab and network-access program from the ground up, developed the curriculum and taught grades K–12, implemented the Linux-based (CentOS) School Dynamics grading software, wrote grants, founded the school's first Tri-M Music Honor Society chapter, and migrated the network to Nebo Christian Academy after the school closed in 2011
-- FreeLife International — Independent Marketing Executive (part-time), 2005–2007: ran an independent health-and-wellness distributorship alongside part-time teaching at McDowell Technical Community College; operated tgwebb.freelife.com
+- McDowell Technical Community College — Academic Resource Center Computer Lab Assistant and Adjunct Instructor (part-time), August 2003–February 2012
+- FreeLife International — Independent Marketing Executive (part-time), 2005–2007: ran an independent health-and-wellness distributorship; operated tgwebb.freelife.com
 - Excite Virtual Places — Community Moderator, late 1990s–early 2000s: moderated live avatar chat rooms for a graphical chat platform; worked closely with platform owners
 
 Work with me
