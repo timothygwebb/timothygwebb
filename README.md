@@ -9,7 +9,7 @@ Currently pursuing a full-time senior site reliability / platform engineering ro
 What I do
 - Site reliability: production support, deployment pipelines (Development, Test, Production), incident resolution, runbooks and documentation
 - Data integrations & automation: Azure PaaS and SaaS, Azure Automation runbooks, PowerShell, Python, SSIS
-- Analytics: Power BI and Microsoft Fabric administration, FinOps / Azure Cost Management
+- Analytics: Power BI and Microsoft Fabric administration, Cognos, Tableau, FinOps / Azure Cost Management
 - Systems management: ERP administration, IT infrastructure, identity and access management
 
 Projects
